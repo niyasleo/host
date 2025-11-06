@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+
+  <!-- Internal CSS -->
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+
+    header {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+
+    nav {
+      background-color: #444;
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: #00adb5;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #00adb5;
+      border-bottom: 2px solid #00adb5;
+      display: inline-block;
+      margin-bottom: 20px;
+    }
+
+    .projects {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .project-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 20px;
+      width: 280px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .project-card:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 30px;
+    }
+
+    .contact-info a {
+      color: #00adb5;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Muhammed Niyas</h1>
+    <p>Web Developer | Designer | Programmer</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I’m Niyas, a passionate web developer who loves creating clean and modern designs using HTML, CSS, and JavaScript. I enjoy learning new technologies and building projects that make a difference.</p>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Coffee Shop Website</h3>
+        <p>A responsive website built with HTML, CSS, and Bootstrap showcasing a coffee brand.</p>
+      </div>
+      <div class="project-card">
+        <h3>Portfolio Page</h3>
+        <p>This personal portfolio page demonstrates my design and coding skills.</p>
+      </div>
+      <div class="project-card">
+        <h3>Python Projects</h3>
+        <p>Mini applications created using Python such as a calculator and quiz game.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>If you'd like to work together or just say hello, feel free to reach out!</p>
+    <div class="contact-info">
+      <p>Email: <a href="mailto:niyas@example.com">niyas@example.com</a></p>
+      <p>GitHub: <a href="#">github.com/niyas</a></p>
+      <p>LinkedIn: <a href="#">linkedin.com/in/niyas</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Muhammed Niyas. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
